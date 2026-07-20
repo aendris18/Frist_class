@@ -1,1 +1,1 @@
-# Frist_class
+my Frist_class
